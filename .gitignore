@@ -1,0 +1,17 @@
+node_modules
+dist
+*.log
+.DS_Store
+eval-data/raw/
+eval-data/*.txt
+public/ocr/
+eval-data/cache/
+.models-cache/
+public/models/
+public/ort/
+tsconfig.tsbuildinfo
+*.part
+.claude/
+submission/build/node_modules/
+submission/build/work/
+public/standard_fonts/

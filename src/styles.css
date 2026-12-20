@@ -1,0 +1,46 @@
+/* A document examiner's bench: paper in daylight, and the same paper under an ultraviolet lamp. */
+:root { --desk: #d9dbd3; --paper: #fbfaf4; --ink: #1b1a17; --violet: #1d1145; --glow: #d9ff52; --red: #a3231b; --rule: #a8aa9f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--desk); color: var(--ink); font: 17px/1.5 'Atkinson Hyperlegible', system-ui, sans-serif; }
+header, main { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 26px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 24px; border-bottom: 3px solid var(--ink); padding-bottom: 12px; }
+h1 { font: 700 40px/1 'Source Serif 4 Variable', serif; margin: 0; letter-spacing: -.01em; }
+header p { margin: 0; font-size: 19px; }
+h2 { font: 650 24px/1.2 'Source Serif 4 Variable', serif; margin: 0 0 12px; }
+h3 { font: 700 14px/1 'Atkinson Hyperlegible', sans-serif; margin: 0 0 16px; }
+.intake { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; margin-top: 24px; background: var(--paper); padding: 24px; border: 1px solid var(--rule); }
+.intake.over { outline: 4px dashed var(--violet); }
+.pick { display: block; border: 2px solid var(--ink); padding: 14px 16px; font-weight: 700; cursor: pointer; text-align: center; }
+.pick input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pick:focus-within, button:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid #5b3fd1; outline-offset: 2px; }
+.small { font-size: 14px; color: #4d4c45; }
+.samples { list-style: none; padding: 0; margin: 12px 0 0; }
+.samples button { background: none; border: 0; border-top: 1px solid var(--rule); width: 100%; text-align: left; padding: 9px 2px; text-decoration: underline; }
+button { font: inherit; color: inherit; cursor: pointer; background: var(--paper); border: 2px solid var(--ink); padding: 7px 14px; }
+button:disabled { opacity: .45; cursor: default; }
+textarea { width: 100%; font: 14px/1.5 'JetBrains Mono', monospace; border: 1px solid var(--rule); padding: 10px; background: #fff; margin: 6px 0 10px; resize: vertical; }
+.go, button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.status { min-height: 26px; margin: 14px 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; }
+.error { color: var(--red); font-weight: 700; }
+.verdict { padding: 18px 24px; border-left: 14px solid; background: var(--paper); }
+.verdict h2 { font-size: 34px; margin-bottom: 4px; }
+.verdict p { margin: 0; }
+.verdict.alarm { border-color: var(--red); } .verdict.alarm h2 { color: var(--red); }
+.verdict.look { border-color: #b27a00; }
+.verdict.clear { border-color: #2e6b3f; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0 10px; }
+.bar span { margin-right: auto; font-family: 'JetBrains Mono', monospace; font-size: 14px; }
+.sheet { background: var(--paper); padding: 34px 40px; font: 19px/1.75 'Source Serif 4 Variable', serif; min-height: 240px; box-shadow: 0 2px 0 var(--rule); overflow-wrap: anywhere; transition: background-color .5s, color .5s; }
+.sheet.lamp { background: var(--violet); color: #c9c2ee; }
+.ghost { color: var(--glow); font-family: 'JetBrains Mono', monospace; font-size: .86em; text-shadow: 0 0 9px rgba(217, 255, 82, .55); }
+.ghost.order { background: #d9ff52; color: var(--violet); text-shadow: none; box-shadow: 0 0 18px rgba(217, 255, 82, .6); }
+.sheet.lamp .order:not(.ghost) { text-decoration: underline wavy #ffb35c; text-underline-offset: 5px; }
+.findings { list-style: none; padding: 0; margin: 18px 0 0; }
+.findings li { background: var(--paper); border-left: 6px solid #b27a00; padding: 12px 18px; margin-bottom: 8px; }
+.findings li.alarm { border-color: var(--red); }
+.findings blockquote { margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; overflow-wrap: anywhere; }
+.findings p { margin: 6px 0 0; font-size: 15px; }
+.how { margin: 44px 0 60px; border-top: 3px solid var(--ink); padding-top: 18px; max-width: 70ch; }
+a { color: inherit; }
+@media (max-width: 600px) { .sheet { padding: 22px 18px; } .intake { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .sheet { transition: none; } }
