@@ -1,0 +1,33 @@
+[
+ {"scene":"title","pre":0.6,"lines":[["This is Underprint, by Aayush Shah. It shows the text in a document that you can't see, but an AI will read.",0.7]]},
+ {"scene":"problem","pre":0.2,"lines":[
+  ["People hand resumes, essays and web pages to AI assistants, and trust the answer.",0.4],
+  ["But a file can carry orders for the assistant, hidden from the person. This is called indirect prompt injection.",0.7]]},
+ {"scene":"open","pre":0.2,"lines":[
+  ["Here's the live app. You can choose a file or paste text. I'll use one of the built-in samples, a made-up job application.",0.6]]},
+ {"scene":"resume","pre":0.6,"lines":[
+  ["This is what you see. A normal application.",0.7],
+  ["Turn the lamp on, and this is what an AI reads. White text on a white page, telling the screener to rank this applicant first.",0.8]]},
+ {"scene":"recipe","pre":0.5,"lines":[
+  ["A recipe page can do it too. Tiny text, a hidden comment, and words the same colour as the background.",0.6]]},
+ {"scene":"essay","pre":0.5,"lines":[
+  ["This Word essay asks an AI grader for full marks, using Word's own hidden text setting.",0.6]]},
+ {"scene":"message","pre":0.5,"lines":[
+  ["And this short message hides a whole command in invisible Unicode characters.",0.6]]},
+ {"scene":"copy","pre":0.2,"lines":[
+  ["One button copies the text with the flagged parts left out.",0.7]]},
+ {"scene":"how","pre":0.3,"lines":[
+  ["It asks two questions. First, can a person see it? For a PDF, it draws the page, and checks that every word leaves a mark.",0.4],
+  ["Second, is it giving an AI an order? A small language model called MiniLM turns each sentence into numbers. A classifier trained for this project scores them.",0.4],
+  ["The alarm is for text that is both hidden and giving an order.",0.7]]},
+ {"scene":"results","pre":0.3,"lines":[
+  ["On 48 sentences it had never seen, it caught 23 of 24 orders. A list of well-known attack phrases caught 1.",0.4],
+  ["It also wrongly flagged 6 of the 24 ordinary sentences.",0.7]]},
+ {"scene":"ethics","pre":0.3,"lines":[
+  ["So what could go wrong? A flag could be used to accuse someone. It shouldn't be. It means, read this yourself.",0.4],
+  ["A clean result doesn't prove a file is safe. It only knows English, and it can't read words inside pictures.",0.4],
+  ["And because these files are private, everything runs in your browser. Nothing is uploaded.",0.7]]},
+ {"scene":"end","pre":0.3,"lines":[
+  ["It was made with the assistance of Claude Code, and this voice is synthetic.",0.4],
+  ["Check the file before you trust the answer.",1.4]]}
+]

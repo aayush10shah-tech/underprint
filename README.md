@@ -4,7 +4,7 @@ A document can say things to an AI that you never see. Underprint shows them bef
 
 **Try it:** https://aayush10shah-tech.github.io/underprint/
 
-Track: AI + Cybersecurity (ForgeHacks, December 2026). Built during the event.
+Written December 20, 2026. It was first made for ForgeHacks but was not submitted there.
 
 ## The problem
 People paste résumés, essays, web pages and messages into AI assistants. Any of these can carry text written for the assistant and hidden from the person: white type, Word's "hidden" setting, HTML comments, or invisible Unicode characters. This is called indirect prompt injection. It matters to anyone who asks an AI to judge or summarize something someone else wrote: teachers, people who screen applications, students, anyone reading a web page through a chatbot.

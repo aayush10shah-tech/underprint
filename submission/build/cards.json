@@ -1,0 +1,6 @@
+{
+ "problem": ["You read the page. The AI reads the <b>file</b>.", "Text hidden in the file can give the AI orders."],
+ "how": ["1. <b>Can a person see it?</b> Drawn PDF page, Word formatting, page styles, invisible characters.", "2. <b>Is it giving an AI an order?</b> MiniLM sentence model + a classifier trained for this project.", "Hidden <b>and</b> ordering is the alarm."],
+ "ethics": ["A flag means <b>read this yourself</b>. It is not proof against a person.", "Clean does not mean safe. English only. No words inside pictures.", "Runs in your browser. <b>Nothing is uploaded.</b>"],
+ "end": ["Made by Aayush Shah with the assistance of Claude Code. Synthetic voice. Sample documents are made up.", "<b>aayush10shah-tech.github.io/underprint</b>"]
+}
